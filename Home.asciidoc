@@ -1,2 +1,3 @@
-= Welcome to the culteve wiki!
+:toc:
 
+= Welcome to the culteve wiki!
